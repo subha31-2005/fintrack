@@ -1,0 +1,10 @@
+{
+  "name": "finance-tracker-root",
+  "version": "1.0.0",
+  "description": "Root workspace runner for FinTrack MERN application",
+  "scripts": {
+    "server": "npm run dev --prefix finance-tracker/server",
+    "client": "npm run dev --prefix finance-tracker/client",
+    "dev": "start cmd /k \"npm run server\" && start cmd /k \"npm run client\""
+  }
+}
